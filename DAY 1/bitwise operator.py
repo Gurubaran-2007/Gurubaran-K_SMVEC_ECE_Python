@@ -1,0 +1,11 @@
+a = int(input("enter the first number: "))
+abin = bin(a)
+b = int(input("enter the second number: "))
+bbin = bin(b)
+
+print("AND: ", a&b)
+print("OR: ", a|b)
+print("NOT: ", ~a)
+print("XOR: ", a^b)
+print("Left shift: ", a<<2)
+print("Right shift: ", a>>2)
